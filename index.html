@@ -298,9 +298,13 @@ footer{background:#1d1b19; color:#cfc9bd; margin-top:0}
   background-size:16px 16px; background-position:0 0, 8px 8px;
 }
 .foot-seal{
-  width:138px; margin:-48px auto 0; position:relative; z-index:2; text-align:center;
+  /* cream medallion disc so the thin red seal never sits on the busy
+     red/black diamond band or the dark footer — it reads like a wax seal */
+  width:158px; margin:-64px auto 0; position:relative; z-index:2; text-align:center;
+  background:var(--card); border-radius:50%; padding:13px;
+  border:2px solid var(--charcoal); box-shadow:0 10px 26px rgba(0,0,0,.4);
 }
-.foot-seal img{width:100%; height:auto; display:block; filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.foot-seal img{width:100%; height:auto; display:block}
 .foot-grid{
   max-width:1180px; margin:0 auto; padding:26px 20px 34px;
   display:grid; grid-template-columns:1.4fr 1fr 1.2fr; gap:36px;
@@ -442,8 +446,6 @@ footer{background:#1d1b19; color:#cfc9bd; margin-top:0}
       <p>نحارب لأجل نجاح عملائنا — نصيب أهدافك بدقة، ونصنع لعلامتك حضوراً لا يُقهر.</p>
       <p>مؤسسة رماح للخدمات التسويقية — س.ت: <span dir="ltr">7053159690</span></p>
       <p>هذه القائمة أُعدّت بواسطة رماح لصالح Basant Perfumes — كل بطاقة تعرض الحساب كما يظهر على إنستجرام.</p>
-      <p class="foot-note">لاعتماد مؤثرة، اضغط زر «اعتماد» في بطاقتها — سيُكتب الاعتماد مباشرة في <a href="https://docs.google.com/spreadsheets/d/12FI2IbJyuxfzXQuYhCkd-OeSU3fFgrGwMpNzQLKTqTc/edit" target="_blank" rel="noopener">ملف الاعتماد (Google Sheets)</a>.</p>
-      <p class="foot-note">أرقام المتابعين والمنشورات مأخوذة من الملفات العامة للحسابات على إنستجرام بتاريخ 3 ديسمبر 2026، وقد تتغير مع الوقت.</p>
     </div>
     <div>
       <h4>روابط سريعة</h4>
